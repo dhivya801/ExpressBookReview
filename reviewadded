@@ -1,0 +1,12 @@
+curl -X PUT http://localhost:3000/books/review/2 \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer <JWT_TOKEN>" \
+  -d '{"review":"Excellent collection."}'
+
+{
+  "message": "Review added/updated successfully",
+  "isbn": "2",
+  "reviews": {
+    "charlie": "Excellent collection."
+  }
+}

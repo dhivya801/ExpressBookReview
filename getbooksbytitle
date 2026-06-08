@@ -1,0 +1,14 @@
+curl http://localhost:3000/books/title/Hamlet
+
+{
+  "books": [
+    {
+      "isbn": "3",
+      "author": "William Shakespeare",
+      "title": "Hamlet",
+      "reviews": {
+        "john": "A timeless tragedy with unforgettable lines."
+      }
+    }
+  ]
+}

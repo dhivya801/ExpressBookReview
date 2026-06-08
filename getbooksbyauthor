@@ -1,0 +1,14 @@
+curl http://localhost:3000/books/author/Chinua%20Achebe
+
+{
+  "books": [
+    {
+      "isbn": "1",
+      "author": "Chinua Achebe",
+      "title": "Things Fall Apart",
+      "reviews": {
+        "jane": "A powerful novel that explores the clash of cultures."
+      }
+    }
+  ]
+}

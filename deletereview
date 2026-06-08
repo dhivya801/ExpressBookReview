@@ -1,0 +1,8 @@
+curl -X DELETE http://localhost:3000/books/review/2 \
+  -H "Authorization: Bearer <JWT_TOKEN>"
+
+{
+  "message": "Review deleted successfully",
+  "isbn": "2",
+  "reviews": {}
+}

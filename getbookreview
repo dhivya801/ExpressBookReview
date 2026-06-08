@@ -1,0 +1,8 @@
+curl http://localhost:3000/books/review/1
+
+{
+  "isbn": "1",
+  "reviews": {
+    "jane": "A powerful novel that explores the clash of cultures."
+  }
+}

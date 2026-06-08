@@ -1,0 +1,30 @@
+curl http://localhost:3000/books
+
+{
+  "books": {
+    "1": {
+      "author": "Chinua Achebe",
+      "title": "Things Fall Apart",
+      "reviews": {
+        "jane": "A powerful novel that explores the clash of cultures."
+      }
+    },
+    "2": {
+      "author": "Hans Christian Andersen",
+      "title": "Fairy tales",
+      "reviews": {}
+    },
+    "3": {
+      "author": "William Shakespeare",
+      "title": "Hamlet",
+      "reviews": {
+        "john": "A timeless tragedy with unforgettable lines."
+      }
+    },
+    "4": {
+      "author": "Jane Austen",
+      "title": "Pride and Prejudice",
+      "reviews": {}
+    }
+  }
+}
